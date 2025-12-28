@@ -1,15 +1,15 @@
-## Rediseño Twitch
+# Rediseño Twitch
 
 Proyecto de diseño UX/UI realizado en Figma como proyecto de diseño centrado en el usuario para Metodoloías Ágiles de Desarrollo Web. 
 
 --- 
 
-# Objetivo general
+## Objetivo general
 Rediseñar la experiencia de usuario de la aplicación web de Twitch para optimizar la accesibilidad y la personalización de la interfaz, ofreciendo un entorno más inclusivo, adaptable y fácil de usar, que mejore la interacción entre los espectadores y los contenidos de streaming de videojuegos; todo lo anterior a través del diseño centrado en el usuario. 
 
 ---
 
-# Metodología aplicada
+## Metodología aplicada
 
 El proyecto se desarrolló siguiendo un enfoque de Diseño Centrado en el Usuario (DCU), con el objetivo de fundamentar las decisiones de diseño en necesidades reales y patrones de uso de los usuarios.
 
@@ -21,17 +21,17 @@ Finalmente, con base en los requisitos definidos y los hallazgos del Card Sortin
 
 ---
 
-# Herramientas utilizadas
+## Herramientas utilizadas
 
 - Figma
 - Principios de UX/UI
 - Diseño centrado en el usuario
 - UXteak
 
-# 👉 Ver prototipo en Figma: https://www.figma.com/design/gWt6e51ykL68kKubcTRsJd/Twitch-v1?m=auto&t=w9nDaVgMmGDA6g38-1 
+## 👉 Ver prototipo en Figma: https://www.figma.com/design/gWt6e51ykL68kKubcTRsJd/Twitch-v1?m=auto&t=w9nDaVgMmGDA6g38-1 
 
 ---
 
-# Nota:
+## Nota:
 Este proyecto tiene fines académicos.  
 La aplicación rediseñada se basa en una plataforma de streaming conocida y no representa un producto oficial.
